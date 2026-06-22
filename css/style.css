@@ -1,0 +1,375 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+img{
+    width:100%;
+}
+
+.floatleft{
+    float: left;
+}
+.container{
+    width:100%;
+    padding: 0px 16px 0px 16px ;
+}
+.logo{
+    width:20%;
+    
+}
+.logo img{
+    width:80%;
+    
+}
+.search-box{
+    width: 55%;
+    height:60px;
+    
+
+}
+.icons{
+    width:25%;
+    margin-top: 10px;
+    
+    
+}
+.search-input{
+    width:400px;
+    background-color: rgb(184, 190, 190);
+    margin: 0 auto;
+    margin-top: 20px;
+    padding: 8px;
+    border-radius: 10px;
+}
+.search-input input{
+    border: none;
+    background-color: transparent;
+
+}
+.icons ul{
+    
+    padding: 5px;
+    margin-left: auto;
+    width:300px;
+}
+.icons li{
+    list-style: none;
+     display: inline-block;
+     margin: 5px;
+}
+.box{
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    background-color: rgb(199, 194, 194);
+    text-align: center;
+    line-height: 50px;
+}
+.logout{
+    background: radial-gradient(circle,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    border-radius: 8px;
+    padding: 6px;
+}
+.logout span{
+    color: white;
+    font-size: 15px;
+}
+.clear{
+    clear:both;
+}
+.side-menu{
+    width:15%;
+    height: 90vh;
+    
+    padding: 9px;
+    background-color: white;
+
+}
+body{
+    background-color:rgb(245, 241, 241) ;
+}
+header{
+background-color: white;
+}
+.feed-menu{
+    width:60%;
+    height:90vh;
+    
+    padding: 15px;
+}
+.insight-area{
+    width:25%;
+    height:90vh;
+    
+}
+.circle-logo{
+    width:80px;
+    height:80px;
+    
+    border-radius: 50%;
+    overflow: hidden;
+    
+}
+.user-name{
+    margin-top: 12px;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+.switch1{
+    margin-top:12px;
+}
+.switch{
+    background-color: transparent;
+    border:none;
+    color:rgb(75, 145, 219);
+    font-size: 17px;
+}
+.ul{
+    list-style: none;
+    padding: 0;
+    margin-left: 10px;
+    margin-top: 15px;
+}
+.list{
+    
+    padding: 8px;
+    
+    margin-top: 15px;
+}
+li.action{
+    background-color: rgb(222, 215, 215);
+    border-radius: 6px;
+
+}
+.stories-frame{
+    width:80px;
+    height:80px;
+    background-color: rgb(0, 255, 110);
+    border-radius: 50%;
+    
+}
+.stories-updates{
+    width: 100%;
+    margin-top: 7px;
+    margin-right: 10px;
+    padding: 15px;
+    
+    background-color: white;
+    border-radius: 10px;
+}
+.display-inline-block{
+    display: inline-block;
+    margin-right: 8px;
+    position: relative;
+}
+.display-inline-block p{
+    text-align: center;
+}
+.stories-box{
+    padding: 8px;
+}
+.plus{
+    width:20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: rgb(104, 104, 252);
+    color: white;
+    position: absolute;
+    text-align: center;
+    line-height: 20px;
+    top: 50px;
+    right: 10px;
+}
+ .display-inline-block .hs img{
+    object-position:middle;
+}
+.story-logo{
+    border: 3px solid red;
+}
+.floatright{
+    float: right;
+}
+.news-feed{
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+}
+.news{
+    font-size: 12px;
+    font-family: sans-serif;
+}
+.news-feed button{
+    background-color: transparent;
+    border: none;
+}
+.content{
+    width: 100%;
+    height: 700px;
+    background-color: aliceblue;
+    padding: 10px;
+}
+.content .con-1{
+    width: 60px;
+    height: 60px;
+}
+.con-3{ color: black;
+
+}
+.reels{
+    width: 100%;
+    height:500px;
+   
+    border-radius: 20px;
+    overflow: hidden; 
+    /* object-fit: cover; */
+}
+.likes{
+    margin-top: 10px;
+    
+}
+.reels img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    object-position: top;
+}
+.like-1{
+    background-color: red;
+    color: white;
+    border-radius: 40px;
+    padding: 8px;
+    
+}
+.comment{
+    margin-top: 7px;
+    margin-left: 5px;
+    font-size: large;
+    color: rgb(70, 69, 69);
+}
+.share{
+    margin-top: 6px;
+    margin-left: 7px;
+    font-size: large;
+    color: rgb(70, 69, 69);
+
+}
+.save{
+    margin-top: 6px;
+   margin-right: 5px;
+    font-size:20px;
+
+}
+.likes-2{
+    margin-top: 10px;
+    
+}
+.l1{
+    width: 20px;
+    height: 20px;
+    background-color: aqua;
+    border-radius: 50%;
+    object-fit: cover;
+    
+    
+}
+.l1 img{
+    overflow: hidden;
+}
+.strong{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.left{
+    margin-right: 10px;
+}
+.likes-2 p{
+    font-size: 20px;
+}
+.content-1{
+    margin-top: 10px;
+}
+.ins-1 {
+    margin-top: 5px;
+}
+.ins-1 button{
+    background-color: transparent;
+    border:none ;
+}
+.span{
+    color:rgb(24, 133, 24);
+}
+.ins-1 p{
+    margin-top: 10px;
+}
+.ins-1 .btn-1{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 5px;
+
+}
+.dig-1{
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.dig-1 img{
+    background-color: transparent;
+}
+.sug-1{
+    margin-top: 10px;
+}
+.sug-1 button{
+    background-color: transparent;
+    border:none;
+}
+.hi-1{
+    padding: 0;
+    list-style: none;
+    margin-top: 10px;
+}
+.hi-2 { 
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+}
+.hi-3
+{
+    margin-top: 2px;
+    margin-left: 7px;
+}
+.hi-3 p{
+    color: rgb(151, 150, 150);
+}
+.hi-4{
+    margin-right: 10px;
+}
+.hi-5{
+    background-color: transparent;
+    color: rgb(57, 178, 231);
+    border: none;
+    font-size: 17px;
+}
+.hi-6{
+    margin-top: 15px;
+}
+.hi-7{
+    text-decoration: none;
+    color: rgb(107, 105, 105);
+    
+}
+.hi-8{
+    margin-top: 17px;
+}
+.hi-8 span{
+    font-size: 4px;
+    color: grey;
+}
+.hi-9{
+    margin-top: 10px;
+    color: grey;
+}
+
+
+
